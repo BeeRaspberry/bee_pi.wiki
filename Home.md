@@ -10,10 +10,10 @@ The second year, we got honey but nothing like the first year. One hive made it 
 The third year, the hives disappeared in November while we were on vacation.
 This year (2018) is up in the air. 
 
-Although, the hives are within feet of each other, the same hive does better every year. Even when both hives collapse, and need to start fresh.
+Although, the project started out as merge of two interest. It's moved on to answer the question of why one hive does better than the other - every year. The hives are next to each other. Less than five feet apart. Yet, every year, one hive produces more honey, produces more bees, and more likely to survive the winter. 
 
-I figured, I have two PIs doing nothing. Why not use them? The project has been a work in progress for three years as I jump all in (usually in the winter), and then pull back when the weather gets nice.
-
+## How to Use
+The project remains a work in progress, so expect problems. In fact, the project hasn't reached the state of being a hive.
 
 The code is free to download.
 
